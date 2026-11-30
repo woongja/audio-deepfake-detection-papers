@@ -1,6 +1,6 @@
 # Evaluation, Metrics & Benchmarks
 
-> 157 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-11-30
+> 158 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-01
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | 2026 | [Do Layer Rankings Survive Silence Trimming? The Silence Shortcut in Frozen WavLM Representations for Audio Deepfake Detection](https://arxiv.org/abs/2611.32457) · [📝 요약](../summaries/do-layer-rankings-survive-silence-trimming-the-silence-shortcut-in-frozen-wavlm.md) | Nur Elabid et al. | arXiv |  |
 | 2026 | [Perfect Scores, Misplaced Explanations: A Controlled Study of Explainability in Audio Deepfake Detection](https://arxiv.org/abs/2611.32593) · [📝 요약](../summaries/perfect-scores-misplaced-explanations-a-controlled-study-of-explainability-in-au.md) | David Combei et al. | arXiv |  |
 | 2026 | [File Size as a Potential Dataset Bias in Audio-Visual Deepfake Data](https://arxiv.org/abs/2611.32979) · [📝 요약](../summaries/file-size-as-a-potential-dataset-bias-in-audio-visual-deepfake-data.md) | > **제출일:** 2026-11-24 | arXiv |  |
+| 2026 | [Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech](https://arxiv.org/abs/2611.37073) · [📝 요약](../summaries/same-speaker-not-human-forensic-voice-examiners-and-modern-deepfake-speech.md) | Kamil Malinka et al. | arXiv |  |
 | 2025 | [Audio Deepfake Detection: What Has Been Achieved and What Lies Ahead](https://www.semanticscholar.org/paper/c69e72c518ceb6b023f72511c94352934c1bd20b) | Bowen Zhang et al. | Sensors | 44 |
 | 2025 | [EnvSDD: Benchmarking Environmental Sound Deepfake Detection](https://arxiv.org/abs/2505.19203) · [📝 요약](../summaries/envsdd-benchmarking-environmental-sound-deepfake-detection.md) | Han Yin et al. | Interspeech | 21 |
 | 2025 | [Speech DF Arena: A Leaderboard for Speech DeepFake Detection Models](https://arxiv.org/abs/2509.02859) · [📝 요약](../summaries/speech-df-arena-a-leaderboard-for-speech-deepfake-detection-models.md) | Sandipana Dowerah et al. | IEEE Open Journal of Signal Processing | 16 |

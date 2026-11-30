@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1421-blue) ![updated](https://img.shields.io/badge/updated-2026--11--30-green)
+![papers](https://img.shields.io/badge/papers-1423-blue) ![updated](https://img.shields.io/badge/updated-2026--12--01-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -10,17 +10,17 @@ Generated from a personally maintained research corpus.
 
 - [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (253)
 - [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (616)
-- [Detection Architectures & Encoders](topics/architectures.md) (259)
+- [Detection Architectures & Encoders](topics/architectures.md) (260)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
 - [LLM-Based Detection](topics/llm-based.md) (27)
 - [Explainability & Attribution](topics/xai-explainability.md) (122)
 - [Noise & Real-World Robustness](topics/noise-robustness.md) (145)
 - [Generalization & OOD](topics/generalization-ood.md) (497)
 - [Neural Codec Deepfakes](topics/codec-deepfake.md) (85)
-- [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (85)
+- [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (86)
 - [Datasets & Corpora](topics/datasets.md) (145)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
-- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (157)
+- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (158)
 - [Speech Synthesis & Conversion (Attack Side)](topics/synthesis-attack-side.md) (11)
 - [Surveys & Reviews](topics/surveys.md) (37)
 - [Training Objectives & Losses](topics/training-objectives.md) (200)
@@ -28,7 +28,7 @@ Generated from a personally maintained research corpus.
 - [Adversarial Attacks & Robustness Testing](topics/adversarial.md) (43)
 - [Challenge Systems & Fusion](topics/systems-fusion.md) (134)
 - [Transfer & Domain Adaptation](topics/transfer-adaptation.md) (67)
-- [Cross-Domain & Multimodal](topics/cross-domain-multimodal.md) (88)
+- [Cross-Domain & Multimodal](topics/cross-domain-multimodal.md) (89)
 
 ## Latest 30 Papers
 
@@ -36,6 +36,8 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
+| 2026-11-27 | [Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors](https://arxiv.org/abs/2611.37187) | Bongsu Jung et al. | [📝](summaries/clustering-free-end-to-end-spoof-diarization-with-encoder-decoder-attractors.md) |  |
+| 2026-11-27 | [Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech](https://arxiv.org/abs/2611.37073) | Kamil Malinka et al. | [📝](summaries/same-speaker-not-human-forensic-voice-examiners-and-modern-deepfake-speech.md) |  |
 | 2026-11-25 | [A Head-Level Investigative Study of Self-Supervised Backbones for Synthetic Speech Detection](https://arxiv.org/abs/2611.34426) | Mohamed Mallat et al. | [📝](summaries/a-head-level-investigative-study-of-self-supervised-backbones-for-synthetic-spee.md) |  |
 | 2026-11-24 | [File Size as a Potential Dataset Bias in Audio-Visual Deepfake Data](https://arxiv.org/abs/2611.32979) | > **제출일:** 2026-11-24 | [📝](summaries/file-size-as-a-potential-dataset-bias-in-audio-visual-deepfake-data.md) |  |
 | 2026-11-24 | [Perfect Scores, Misplaced Explanations: A Controlled Study of Explainability in Audio Deepfake Detection](https://arxiv.org/abs/2611.32593) | David Combei et al. | [📝](summaries/perfect-scores-misplaced-explanations-a-controlled-study-of-explainability-in-au.md) |  |
@@ -64,14 +66,12 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-02 | [ReplayFactor: Replay-Aware Dual-Attribute Learning for Practical Speech Deepfake Detection](https://arxiv.org/abs/2611.02628) | Miao He et al. | [📝](summaries/replayfactor-replay-aware-dual-attribute-learning-for-practical-speech-deepfake.md) |  |
 | 2026-10-31 | [Pop Goes the Verifier: Phoneme-Targeted Data Poisoning of Voice Liveness Detection](https://arxiv.org/abs/2611.01095) | Eshaq Jamdar et al. | [📝](summaries/pop-goes-the-verifier-phoneme-targeted-data-poisoning-of-voice-liveness-detectio.md) |  |
 | 2026-10-25 | [ASR-Protected Fusion and Reference-Anchored Policy Optimization for Joint ASR and Word-Level Speech Anti-Spoofing](https://arxiv.org/abs/2610.34156) | Xueping Zhang et al. | [📝](summaries/asr-protected-fusion-and-reference-anchored-policy-optimization-for-joint-asr-an.md) |  |
-| 2026-10-24 | [AV-FABLE: Audio-Visual Manipulation Forensics in Long-Form Videos](https://arxiv.org/abs/2610.33413) | > **제출일:** 2026-10-24 | [📝](summaries/av-fable-audio-visual-manipulation-forensics-in-long-form-videos.md) |  |
-| 2026-10-20 | [Media Intelligence Platform: Multimodal Detection of Synthetic and Manipulated Content](https://arxiv.org/abs/2610.27974) | David Fischinger et al. | [📝](summaries/media-intelligence-platform-multimodal-detection-of-synthetic-and-manipulated-co.md) |  |
 
 ## Papers per Year
 
 | Year | Papers |
 |---|---|
-| 2026 | 275 |
+| 2026 | 277 |
 | 2025 | 304 |
 | 2024 | 217 |
 | 2023 | 146 |
