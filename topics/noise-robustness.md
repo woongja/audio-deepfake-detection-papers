@@ -1,6 +1,6 @@
 # Noise & Real-World Robustness
 
-> 145 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-01
+> 145 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-02
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|

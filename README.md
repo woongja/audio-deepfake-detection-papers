@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1423-blue) ![updated](https://img.shields.io/badge/updated-2026--12--01-green)
+![papers](https://img.shields.io/badge/papers-1423-blue) ![updated](https://img.shields.io/badge/updated-2026--12--02-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -42,11 +42,11 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-24 | [File Size as a Potential Dataset Bias in Audio-Visual Deepfake Data](https://arxiv.org/abs/2611.32979) | > **제출일:** 2026-11-24 | [📝](summaries/file-size-as-a-potential-dataset-bias-in-audio-visual-deepfake-data.md) |  |
 | 2026-11-24 | [Perfect Scores, Misplaced Explanations: A Controlled Study of Explainability in Audio Deepfake Detection](https://arxiv.org/abs/2611.32593) | David Combei et al. | [📝](summaries/perfect-scores-misplaced-explanations-a-controlled-study-of-explainability-in-au.md) |  |
 | 2026-11-24 | [Do Layer Rankings Survive Silence Trimming? The Silence Shortcut in Frozen WavLM Representations for Audio Deepfake Detection](https://arxiv.org/abs/2611.32457) | Nur Elabid et al. | [📝](summaries/do-layer-rankings-survive-silence-trimming-the-silence-shortcut-in-frozen-wavlm.md) |  |
+| 2026-11-21 | [MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake](https://arxiv.org/abs/2611.31301) | > **제출일:** 2026-11-21 | [📝](summaries/mozaic-an-audio-video-deepfake-benchmark-for-telling-what-is-fake.md) |  |
 | 2026-11-23 | [Ultrasound Watermark: Real-time Acoustic Watermarking against Voice Scams on Smartphones](https://arxiv.org/abs/2611.30106) | Renzhi Hao et al. | [📝](summaries/ultrasound-watermark-real-time-acoustic-watermarking-against-voice-scams-on-smar.md) |  |
 | 2026-11-23 | [Which Layer to Trust? Layer Selection in Frozen Speech Encoders for Singing-Voice Deepfake Detection under Signal Corruption](https://arxiv.org/abs/2611.29871) | Benjamin Hurt et al. | [📝](summaries/which-layer-to-trust-layer-selection-in-frozen-speech-encoders-for-singing-voice.md) |  |
 | 2026-11-23 | [Characterizing Frozen SSL Encoders and Backends for Cross-Domain Speech Deepfake Detection](https://arxiv.org/abs/2611.29865) | Benjamin Hurt et al. | [📝](summaries/characterizing-frozen-ssl-encoders-and-backends-for-cross-domain-speech-deepfake.md) |  |
 | 2026-11-22 | [SWIFT: A Handcrafted, Arithmetic-Minimal FPGA Engine for Real-Time Audio Deepfake Detection](https://arxiv.org/abs/2611.29315) | Chirantan Banerjee et al. | [📝](summaries/swift-a-handcrafted-arithmetic-minimal-fpga-engine-for-real-time-audio-deepfake.md) |  |
-| 2026-11-21 | [MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake](https://arxiv.org/abs/2611.31301) | > **제출일:** 2026-11-21 | [📝](summaries/mozaic-an-audio-video-deepfake-benchmark-for-telling-what-is-fake.md) |  |
 | 2026-11-21 | [Spoof Localization as Boundary Regression](https://arxiv.org/abs/2611.29085) | Yixuan Xiao et al. | [📝](summaries/spoof-localization-as-boundary-regression.md) |  |
 | 2026-11-21 | [Training Speech Deepfake Detectors against Worst-Case Filters: Gains, Costs and Limits](https://arxiv.org/abs/2611.28718) | Ali Alavi | [📝](summaries/training-speech-deepfake-detectors-against-worst-case-filters-gains-costs-and-li.md) |  |
 | 2026-11-20 | [Benchmarking Neural Defend ARCAS 290M: A Foundation Model for AI-Generated Audio Detection](https://arxiv.org/abs/2611.27784) | Sivashankar Selvarajan et al. | [📝](summaries/benchmarking-neural-defend-arcas-290m-a-foundation-model-for-ai-generated-audio.md) |  |
