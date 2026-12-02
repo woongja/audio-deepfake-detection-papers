@@ -1,6 +1,6 @@
 # Detection Architectures & Encoders
 
-> 260 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-02
+> 260 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-03
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|

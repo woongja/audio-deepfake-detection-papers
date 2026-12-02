@@ -1,6 +1,6 @@
 # Transfer & Domain Adaptation
 
-> 67 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-02
+> 68 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-03
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@
 | 2026 | [Traceback Translators Against Forgetting in Continual Fake Speech Detection](https://arxiv.org/abs/2607.12569) · [📝 요약](../summaries/traceback-translators-against-forgetting-in-continual-fake-speech-detection.md) | Enrico Gottardis et al. | arXiv |  |
 | 2026 | [KanAdapter: A Kolmogorov-Arnold Network-based Plug-and-Play Module for Efficient Fine-tuning of Foundation Speech Models](https://arxiv.org/abs/2609.05281) · [📝 요약](../summaries/kanadapter-a-kolmogorov-arnold-network-based-plug-and-play-module-for-efficient.md) | Phuong Tuan Dat et al. | arXiv |  |
 | 2026 | [Tracing and Relearning Detection Evidence in Text-to-Speech Systems](https://arxiv.org/abs/2609.30983) · [📝 요약](../summaries/tracing-and-relearning-detection-evidence-in-text-to-speech-systems.md) | Eunji Shin et al. | arXiv |  |
+| 2026 | [Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution](https://arxiv.org/abs/2612.01053) · [📝 요약](../summaries/do-fillers-reveal-generator-fingerprints-shared-traces-condition-shift-and-trans.md) | Tarini Sai Padmanabhuni et al. | arXiv |  |
 | 2025 | [Continual Unsupervised Domain Adaptation for Audio Deepfake Detection](https://www.semanticscholar.org/paper/f4bcd1a20f8250a22b8cf6ebdfbb486823c88d46) | Xiaohuan Chen et al. | ICASSP 2025 | 9 |
 | 2025 | [Listen, Analyze, and Adapt to Learn New Attacks: An Exemplar-Free Class Incremental Learning Method for Audio Deepfake Source Tracing](https://arxiv.org/abs/2505.14601) · [📝 요약](../summaries/listen-analyze-and-adapt-to-learn-new-attacks-an-exemplar-free-class-incremental.md) | Yang Xiao et al. | Interspeech | 4 |
 | 2025 | [MoLEx: Mixture of LoRA Experts in Speech Self-Supervised Models for Audio Deepfake Detection](https://arxiv.org/abs/2509.09175) · [📝 요약](../summaries/molex-mixture-of-lora-experts-in-speech-self-supervised-models-for-audio-deepfak.md) | Zihan Pan et al. | Automatic Speech Recognition & Understanding | 4 |
