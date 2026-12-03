@@ -1,6 +1,6 @@
 # Data Augmentation & Curation
 
-> 124 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-03
+> 124 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-04
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
