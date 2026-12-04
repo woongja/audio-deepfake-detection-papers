@@ -1,6 +1,6 @@
 # Explainability & Attribution
 
-> 122 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-04
+> 122 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-05
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|

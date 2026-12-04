@@ -1,6 +1,6 @@
 # Surveys & Reviews
 
-> 37 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-04
+> 37 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-05
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
