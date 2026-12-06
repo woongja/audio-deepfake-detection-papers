@@ -1,6 +1,6 @@
 # Adversarial Attacks & Robustness Testing
 
-> 43 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-06
+> 43 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-07
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|

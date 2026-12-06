@@ -1,6 +1,6 @@
 # Speech Synthesis & Conversion (Attack Side)
 
-> 11 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-06
+> 11 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-07
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
