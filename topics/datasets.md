@@ -1,6 +1,6 @@
 # Datasets & Corpora
 
-> 145 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-07
+> 145 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-08
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|

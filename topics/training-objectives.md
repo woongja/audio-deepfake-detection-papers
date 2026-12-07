@@ -1,6 +1,6 @@
 # Training Objectives & Losses
 
-> 200 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-07
+> 201 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-08
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -43,6 +43,7 @@
 | 2026 | [Conflict-Aware Meta-Learning for Generalizable Speech Deepfake Detection](https://arxiv.org/abs/2611.08758) · [📝 요약](../summaries/conflict-aware-meta-learning-for-generalizable-speech-deepfake-detection.md) | > **제출일:** 2026-11-05 | arXiv |  |
 | 2026 | [Progressive Layer-wise Supervision: Deep-to-Shallow Supervision Annealing for Efficient and Robust Speech Deepfake Detection](https://arxiv.org/abs/2611.20630) · [📝 요약](../summaries/progressive-layer-wise-supervision-deep-to-shallow-supervision-annealing-for-eff.md) | Hoan My Tran et al. | arXiv |  |
 | 2026 | [Training Speech Deepfake Detectors against Worst-Case Filters: Gains, Costs and Limits](https://arxiv.org/abs/2611.28718) · [📝 요약](../summaries/training-speech-deepfake-detectors-against-worst-case-filters-gains-costs-and-li.md) | Ali Alavi | arXiv |  |
+| 2026 | [Multiple Instance Learning for Interpretable Frame-Dependent Synthetic Speech Detection](https://arxiv.org/abs/2612.07309) · [📝 요약](../summaries/multiple-instance-learning-for-interpretable-frame-dependent-synthetic-speech-de.md) | Eros Roselló et al. | arXiv |  |
 | 2025 | [Generalizable Audio Deepfake Detection via Latent Space Refinement and Augmentation](https://arxiv.org/abs/2501.14240) · [📝 요약](../summaries/generalizable-audio-deepfake-detection-via-latent-space-refinement-and-augmentat.md) | Wen Huang et al. | IEEE International Conference on Acoustics, Speech, and Signal Processing | 19 |
 | 2025 | [VoiceRadar: Voice Deepfake Detection using Micro-Frequency and Compositional Analysis](https://www.semanticscholar.org/paper/b6a63c5902acbb80e95d8412e248d0c5f6e514d7) | Kavita Kumari et al. | NDSS 2025 | 11 |
 | 2025 | [Anomaly Detection and Localization for Speech Deepfakes via Feature Pyramid Matching](https://arxiv.org/abs/2503.18032) · [📝 요약](../summaries/anomaly-detection-and-localization-for-speech-deepfakes-via-feature-pyramid-matc.md) | Emma Coletta et al. | European Signal Processing Conference | 7 |

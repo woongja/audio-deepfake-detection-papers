@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1424-blue) ![updated](https://img.shields.io/badge/updated-2026--12--07-green)
+![papers](https://img.shields.io/badge/papers-1426-blue) ![updated](https://img.shields.io/badge/updated-2026--12--08-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -8,22 +8,22 @@ Generated from a personally maintained research corpus.
 
 ## Topics
 
-- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (254)
+- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (255)
 - [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (616)
 - [Detection Architectures & Encoders](topics/architectures.md) (260)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
 - [LLM-Based Detection](topics/llm-based.md) (27)
-- [Explainability & Attribution](topics/xai-explainability.md) (122)
+- [Explainability & Attribution](topics/xai-explainability.md) (123)
 - [Noise & Real-World Robustness](topics/noise-robustness.md) (145)
-- [Generalization & OOD](topics/generalization-ood.md) (497)
+- [Generalization & OOD](topics/generalization-ood.md) (498)
 - [Neural Codec Deepfakes](topics/codec-deepfake.md) (85)
 - [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (86)
 - [Datasets & Corpora](topics/datasets.md) (145)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
-- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (159)
+- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (160)
 - [Speech Synthesis & Conversion (Attack Side)](topics/synthesis-attack-side.md) (11)
 - [Surveys & Reviews](topics/surveys.md) (37)
-- [Training Objectives & Losses](topics/training-objectives.md) (200)
+- [Training Objectives & Losses](topics/training-objectives.md) (201)
 - [Continual & Federated Learning](topics/continual-federated.md) (18)
 - [Adversarial Attacks & Robustness Testing](topics/adversarial.md) (43)
 - [Challenge Systems & Fusion](topics/systems-fusion.md) (134)
@@ -36,6 +36,8 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
+| 2026-12-04 | [Multiple Instance Learning for Interpretable Frame-Dependent Synthetic Speech Detection](https://arxiv.org/abs/2612.07309) | Eros Roselló et al. | [📝](summaries/multiple-instance-learning-for-interpretable-frame-dependent-synthetic-speech-de.md) |  |
+| 2026-12-04 | [Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089) | Nicolas M. Müller et al. | [📝](summaries/right-for-the-wrong-reasons-trivial-shortcuts-in-audio-deepfake-datasets.md) |  |
 | 2026-12-01 | [Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution](https://arxiv.org/abs/2612.01053) | Tarini Sai Padmanabhuni et al. | [📝](summaries/do-fillers-reveal-generator-fingerprints-shared-traces-condition-shift-and-trans.md) |  |
 | 2026-11-27 | [Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors](https://arxiv.org/abs/2611.37187) | Bongsu Jung et al. | [📝](summaries/clustering-free-end-to-end-spoof-diarization-with-encoder-decoder-attractors.md) |  |
 | 2026-11-27 | [Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech](https://arxiv.org/abs/2611.37073) | Kamil Malinka et al. | [📝](summaries/same-speaker-not-human-forensic-voice-examiners-and-modern-deepfake-speech.md) |  |
@@ -64,14 +66,12 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-03 | [CLRM: Cross-Layer Relation Modeling for Audio Deepfake Detection](https://arxiv.org/abs/2611.05678) | Yangyang Qu et al. | [📝](summaries/clrm-cross-layer-relation-modeling-for-audio-deepfake-detection.md) |  |
 | 2026-11-03 | [VeriSpoof: Beyond Real or Fake with One Audio LLM](https://arxiv.org/abs/2611.04634) | Yang Xiao et al. | [📝](summaries/verispoof-beyond-real-or-fake-with-one-audio-llm.md) |  |
 | 2026-11-03 | [Detector-Guided Adversarial Vocoder Training for Text-to-Speech Synthesis](https://arxiv.org/abs/2611.04511) | Jiayan Cui et al. | [📝](summaries/detector-guided-adversarial-vocoder-training-for-text-to-speech-synthesis.md) |  |
-| 2026-11-02 | [ReplayFactor: Replay-Aware Dual-Attribute Learning for Practical Speech Deepfake Detection](https://arxiv.org/abs/2611.02628) | Miao He et al. | [📝](summaries/replayfactor-replay-aware-dual-attribute-learning-for-practical-speech-deepfake.md) |  |
-| 2026-10-31 | [Pop Goes the Verifier: Phoneme-Targeted Data Poisoning of Voice Liveness Detection](https://arxiv.org/abs/2611.01095) | Eshaq Jamdar et al. | [📝](summaries/pop-goes-the-verifier-phoneme-targeted-data-poisoning-of-voice-liveness-detectio.md) |  |
 
 ## Papers per Year
 
 | Year | Papers |
 |---|---|
-| 2026 | 278 |
+| 2026 | 280 |
 | 2025 | 304 |
 | 2024 | 217 |
 | 2023 | 146 |
