@@ -1,6 +1,6 @@
 # Challenge Systems & Fusion
 
-> 134 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-08
+> 134 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-09
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
