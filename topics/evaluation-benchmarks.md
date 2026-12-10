@@ -1,6 +1,6 @@
 # Evaluation, Metrics & Benchmarks
 
-> 160 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-09
+> 163 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-11
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -61,6 +61,9 @@
 | 2026 | [Same Speaker, Not Human: Forensic Voice Examiners and Modern Deepfake Speech](https://arxiv.org/abs/2611.37073) · [📝 요약](../summaries/same-speaker-not-human-forensic-voice-examiners-and-modern-deepfake-speech.md) | Kamil Malinka et al. | arXiv |  |
 | 2026 | [Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution](https://arxiv.org/abs/2612.01053) · [📝 요약](../summaries/do-fillers-reveal-generator-fingerprints-shared-traces-condition-shift-and-trans.md) | Tarini Sai Padmanabhuni et al. | arXiv |  |
 | 2026 | [Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089) · [📝 요약](../summaries/right-for-the-wrong-reasons-trivial-shortcuts-in-audio-deepfake-datasets.md) | Nicolas M. Müller et al. | arXiv |  |
+| 2026 | [Beyond Silence: How Duration and Input Padding Affect the Evaluation of Spoofing Countermeasures Against Voice Clones](https://arxiv.org/abs/2612.14852) · [📝 요약](../summaries/beyond-silence-how-duration-and-input-padding-affect-the-evaluation-of-spoofing.md) | Jaromir Tovarek et al. | arXiv |  |
+| 2026 | [Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions](https://arxiv.org/abs/2612.15342) · [📝 요약](../summaries/tracing-shortcut-cues-from-corpus-to-decision-in-speech-deepfake-detection-usabl.md) | Santiago Rubio et al. | arXiv |  |
+| 2026 | [How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition](https://arxiv.org/abs/2612.15384) · [📝 요약](../summaries/how-trustworthy-are-partial-spoof-detectors-a-cross-domain-operational-audit-for.md) | Yash Sukhdeve et al. | IJCB 2026 |  |
 | 2025 | [Audio Deepfake Detection: What Has Been Achieved and What Lies Ahead](https://www.semanticscholar.org/paper/c69e72c518ceb6b023f72511c94352934c1bd20b) | Bowen Zhang et al. | Sensors | 44 |
 | 2025 | [EnvSDD: Benchmarking Environmental Sound Deepfake Detection](https://arxiv.org/abs/2505.19203) · [📝 요약](../summaries/envsdd-benchmarking-environmental-sound-deepfake-detection.md) | Han Yin et al. | Interspeech | 21 |
 | 2025 | [Speech DF Arena: A Leaderboard for Speech DeepFake Detection Models](https://arxiv.org/abs/2509.02859) · [📝 요약](../summaries/speech-df-arena-a-leaderboard-for-speech-deepfake-detection-models.md) | Sandipana Dowerah et al. | IEEE Open Journal of Signal Processing | 16 |

@@ -1,6 +1,6 @@
 # Generalization & OOD
 
-> 498 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-09
+> 502 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-11
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -135,6 +135,10 @@
 | 2026 | [Do Layer Rankings Survive Silence Trimming? The Silence Shortcut in Frozen WavLM Representations for Audio Deepfake Detection](https://arxiv.org/abs/2611.32457) · [📝 요약](../summaries/do-layer-rankings-survive-silence-trimming-the-silence-shortcut-in-frozen-wavlm.md) | Nur Elabid et al. | arXiv |  |
 | 2026 | [A Head-Level Investigative Study of Self-Supervised Backbones for Synthetic Speech Detection](https://arxiv.org/abs/2611.34426) · [📝 요약](../summaries/a-head-level-investigative-study-of-self-supervised-backbones-for-synthetic-spee.md) | Mohamed Mallat et al. | arXiv |  |
 | 2026 | [Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets](https://arxiv.org/abs/2612.07089) · [📝 요약](../summaries/right-for-the-wrong-reasons-trivial-shortcuts-in-audio-deepfake-datasets.md) | Nicolas M. Müller et al. | arXiv |  |
+| 2026 | [Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries](https://arxiv.org/abs/2612.14314) · [📝 요약](../summaries/beyond-detection-unified-memory-guided-forensics-for-localising-attributing-and.md) | > **제출일:** 2026-12-09 | arXiv |  |
+| 2026 | [Beyond Silence: How Duration and Input Padding Affect the Evaluation of Spoofing Countermeasures Against Voice Clones](https://arxiv.org/abs/2612.14852) · [📝 요약](../summaries/beyond-silence-how-duration-and-input-padding-affect-the-evaluation-of-spoofing.md) | Jaromir Tovarek et al. | arXiv |  |
+| 2026 | [Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions](https://arxiv.org/abs/2612.15342) · [📝 요약](../summaries/tracing-shortcut-cues-from-corpus-to-decision-in-speech-deepfake-detection-usabl.md) | Santiago Rubio et al. | arXiv |  |
+| 2026 | [How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition](https://arxiv.org/abs/2612.15384) · [📝 요약](../summaries/how-trustworthy-are-partial-spoof-detectors-a-cross-domain-operational-audit-for.md) | Yash Sukhdeve et al. | IJCB 2026 |  |
 | 2025 | [Transferable Adversarial Attacks on Audio Deepfake Detection](https://arxiv.org/abs/2501.11902) · [📝 요약](../summaries/transferable-adversarial-attacks-on-audio-deepfake-detection.md) | Muhammad Umar Farooq et al. | 2025 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW) | 22 |
 | 2025 | [EnvSDD: Benchmarking Environmental Sound Deepfake Detection](https://arxiv.org/abs/2505.19203) · [📝 요약](../summaries/envsdd-benchmarking-environmental-sound-deepfake-detection.md) | Han Yin et al. | Interspeech | 21 |
 | 2025 | [Generalizable Audio Deepfake Detection via Latent Space Refinement and Augmentation](https://arxiv.org/abs/2501.14240) · [📝 요약](../summaries/generalizable-audio-deepfake-detection-via-latent-space-refinement-and-augmentat.md) | Wen Huang et al. | IEEE International Conference on Acoustics, Speech, and Signal Processing | 19 |
