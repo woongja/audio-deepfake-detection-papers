@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1430-blue) ![updated](https://img.shields.io/badge/updated-2026--12--11-green)
+![papers](https://img.shields.io/badge/papers-1434-blue) ![updated](https://img.shields.io/badge/updated-2026--12--12-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -8,22 +8,22 @@ Generated from a personally maintained research corpus.
 
 ## Topics
 
-- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (255)
-- [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (616)
+- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (257)
+- [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (617)
 - [Detection Architectures & Encoders](topics/architectures.md) (260)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
 - [LLM-Based Detection](topics/llm-based.md) (27)
-- [Explainability & Attribution](topics/xai-explainability.md) (123)
+- [Explainability & Attribution](topics/xai-explainability.md) (124)
 - [Noise & Real-World Robustness](topics/noise-robustness.md) (145)
-- [Generalization & OOD](topics/generalization-ood.md) (502)
+- [Generalization & OOD](topics/generalization-ood.md) (505)
 - [Neural Codec Deepfakes](topics/codec-deepfake.md) (85)
 - [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (88)
-- [Datasets & Corpora](topics/datasets.md) (146)
+- [Datasets & Corpora](topics/datasets.md) (147)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
-- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (163)
+- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (165)
 - [Speech Synthesis & Conversion (Attack Side)](topics/synthesis-attack-side.md) (11)
 - [Surveys & Reviews](topics/surveys.md) (37)
-- [Training Objectives & Losses](topics/training-objectives.md) (201)
+- [Training Objectives & Losses](topics/training-objectives.md) (202)
 - [Continual & Federated Learning](topics/continual-federated.md) (18)
 - [Adversarial Attacks & Robustness Testing](topics/adversarial.md) (43)
 - [Challenge Systems & Fusion](topics/systems-fusion.md) (134)
@@ -36,6 +36,10 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
+| 2026-12-10 | [Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework](https://arxiv.org/abs/2612.17114) | Xi Xuan et al. | [📝](summaries/disentangled-deepfake-source-verification-unified-formulation-and-hyperbolic-emb.md) |  |
+| 2026-12-10 | [SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection](https://arxiv.org/abs/2612.17016) | Xiaoxuan Guo et al. | [📝](summaries/srdf-a-benchmark-for-stereo-reconstruction-deepfake-detection.md) |  |
+| 2026-12-10 | [Off with Their Heads: A Head-Level Study of Speech SSL Spoof Detectors](https://arxiv.org/abs/2612.16817) | Mohamed Mallat et al. | [📝](summaries/off-with-their-heads-a-head-level-study-of-speech-ssl-spoof-detectors.md) |  |
+| 2026-12-10 | [A Geometric Lens on Cross-Corpus Transferability for Speech Deepfake Detection](https://arxiv.org/abs/2612.15993) | Viola Negroni et al. | [📝](summaries/a-geometric-lens-on-cross-corpus-transferability-for-speech-deepfake-detection.md) |  |
 | 2026-12-09 | [How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition](https://arxiv.org/abs/2612.15384) | Yash Sukhdeve et al. | [📝](summaries/how-trustworthy-are-partial-spoof-detectors-a-cross-domain-operational-audit-for.md) |  |
 | 2026-12-09 | [Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions](https://arxiv.org/abs/2612.15342) | Santiago Rubio et al. | [📝](summaries/tracing-shortcut-cues-from-corpus-to-decision-in-speech-deepfake-detection-usabl.md) |  |
 | 2026-12-09 | [Beyond Silence: How Duration and Input Padding Affect the Evaluation of Spoofing Countermeasures Against Voice Clones](https://arxiv.org/abs/2612.14852) | Jaromir Tovarek et al. | [📝](summaries/beyond-silence-how-duration-and-input-padding-affect-the-evaluation-of-spoofing.md) |  |
@@ -62,16 +66,12 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-17 | [Robust DOA Estimation for GNSS-like Signals Under Jamming: A Rotation-Enhanced SWN-MUSIC Approach](https://arxiv.org/abs/2611.22574) | > **제출일:** 2026-11-17 | [📝](summaries/robust-doa-estimation-for-gnss-like-signals-under-jamming-a-rotation-enhanced-sw.md) |  |
 | 2026-11-16 | [Progressive Layer-wise Supervision: Deep-to-Shallow Supervision Annealing for Efficient and Robust Speech Deepfake Detection](https://arxiv.org/abs/2611.20630) | Hoan My Tran et al. | [📝](summaries/progressive-layer-wise-supervision-deep-to-shallow-supervision-annealing-for-eff.md) |  |
 | 2026-11-09 | [Which Acoustic Features Survive Compression? Tracker-Estimated First-Formant Statistics for Codec-Robust Audio Deepfake Detection](https://arxiv.org/abs/2611.13258) | Yash Sukhdeve et al. | [📝](summaries/which-acoustic-features-survive-compression-tracker-estimated-first-formant-stat.md) |  |
-| 2026-11-09 | [MUTE: Multi-Level Alignment Uncoupling Against Talking-Head Exploitation for Voice Protection](https://arxiv.org/abs/2611.11989) | Donghyun Kim et al. | [📝](summaries/mute-multi-level-alignment-uncoupling-against-talking-head-exploitation-for-voic.md) |  |
-| 2026-11-08 | [When Normality Shifts: Multi-Level WavLM Modeling for Open-World Audio Deepfake Detection](https://arxiv.org/abs/2611.11465) | Daniel Niekurzak et al. | [📝](summaries/when-normality-shifts-multi-level-wavlm-modeling-for-open-world-audio-deepfake-d.md) |  |
-| 2026-11-05 | [Conflict-Aware Meta-Learning for Generalizable Speech Deepfake Detection](https://arxiv.org/abs/2611.08758) | > **제출일:** 2026-11-05 | [📝](summaries/conflict-aware-meta-learning-for-generalizable-speech-deepfake-detection.md) |  |
-| 2026-11-05 | [LABBA: LLM-Assisted Behavioral Biometric Authentication](https://arxiv.org/abs/2611.08343) | > **제출일:** 2026-11-05 | [📝](summaries/labba-llm-assisted-behavioral-biometric-authentication.md) |  |
 
 ## Papers per Year
 
 | Year | Papers |
 |---|---|
-| 2026 | 284 |
+| 2026 | 288 |
 | 2025 | 304 |
 | 2024 | 217 |
 | 2023 | 146 |

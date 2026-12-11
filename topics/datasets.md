@@ -1,6 +1,6 @@
 # Datasets & Corpora
 
-> 146 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-11
+> 147 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-12
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@
 | 2026 | [MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake](https://arxiv.org/abs/2611.31301) · [📝 요약](../summaries/mozaic-an-audio-video-deepfake-benchmark-for-telling-what-is-fake.md) | > **제출일:** 2026-11-21 | arXiv |  |
 | 2026 | [File Size as a Potential Dataset Bias in Audio-Visual Deepfake Data](https://arxiv.org/abs/2611.32979) · [📝 요약](../summaries/file-size-as-a-potential-dataset-bias-in-audio-visual-deepfake-data.md) | > **제출일:** 2026-11-24 | arXiv |  |
 | 2026 | [Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries](https://arxiv.org/abs/2612.14314) · [📝 요약](../summaries/beyond-detection-unified-memory-guided-forensics-for-localising-attributing-and.md) | > **제출일:** 2026-12-09 | arXiv |  |
+| 2026 | [SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection](https://arxiv.org/abs/2612.17016) · [📝 요약](../summaries/srdf-a-benchmark-for-stereo-reconstruction-deepfake-detection.md) | Xiaoxuan Guo et al. | arXiv |  |
 | 2025 | [ASVspoof 5: Design, Collection and Validation of Resources for Spoofing, Deepfake, and Adversarial Attack Detection Using Crowdsourced Speech](https://arxiv.org/abs/2502.08857) · [📝 요약](../summaries/asvspoof-5-design-collection-and-validation-of-resources-for-spoofing-deepfake-a.md) | Xin Wang et al. | Computer Speech and Language | 48 |
 | 2025 | [Audio Deepfake Detection: What Has Been Achieved and What Lies Ahead](https://www.semanticscholar.org/paper/c69e72c518ceb6b023f72511c94352934c1bd20b) | Bowen Zhang et al. | Sensors | 44 |
 | 2025 | [EnvSDD: Benchmarking Environmental Sound Deepfake Detection](https://arxiv.org/abs/2505.19203) · [📝 요약](../summaries/envsdd-benchmarking-environmental-sound-deepfake-detection.md) | Han Yin et al. | Interspeech | 21 |

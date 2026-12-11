@@ -1,6 +1,6 @@
 # Generalization & OOD
 
-> 502 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-11
+> 505 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-12
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -139,6 +139,9 @@
 | 2026 | [Beyond Silence: How Duration and Input Padding Affect the Evaluation of Spoofing Countermeasures Against Voice Clones](https://arxiv.org/abs/2612.14852) · [📝 요약](../summaries/beyond-silence-how-duration-and-input-padding-affect-the-evaluation-of-spoofing.md) | Jaromir Tovarek et al. | arXiv |  |
 | 2026 | [Tracing Shortcut Cues from Corpus to Decision in Speech Deepfake Detection: Usable Information and Interventions](https://arxiv.org/abs/2612.15342) · [📝 요약](../summaries/tracing-shortcut-cues-from-corpus-to-decision-in-speech-deepfake-detection-usabl.md) | Santiago Rubio et al. | arXiv |  |
 | 2026 | [How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition](https://arxiv.org/abs/2612.15384) · [📝 요약](../summaries/how-trustworthy-are-partial-spoof-detectors-a-cross-domain-operational-audit-for.md) | Yash Sukhdeve et al. | IJCB 2026 |  |
+| 2026 | [A Geometric Lens on Cross-Corpus Transferability for Speech Deepfake Detection](https://arxiv.org/abs/2612.15993) · [📝 요약](../summaries/a-geometric-lens-on-cross-corpus-transferability-for-speech-deepfake-detection.md) | Viola Negroni et al. | arXiv |  |
+| 2026 | [Off with Their Heads: A Head-Level Study of Speech SSL Spoof Detectors](https://arxiv.org/abs/2612.16817) · [📝 요약](../summaries/off-with-their-heads-a-head-level-study-of-speech-ssl-spoof-detectors.md) | Mohamed Mallat et al. | arXiv |  |
+| 2026 | [SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection](https://arxiv.org/abs/2612.17016) · [📝 요약](../summaries/srdf-a-benchmark-for-stereo-reconstruction-deepfake-detection.md) | Xiaoxuan Guo et al. | arXiv |  |
 | 2025 | [Transferable Adversarial Attacks on Audio Deepfake Detection](https://arxiv.org/abs/2501.11902) · [📝 요약](../summaries/transferable-adversarial-attacks-on-audio-deepfake-detection.md) | Muhammad Umar Farooq et al. | 2025 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW) | 22 |
 | 2025 | [EnvSDD: Benchmarking Environmental Sound Deepfake Detection](https://arxiv.org/abs/2505.19203) · [📝 요약](../summaries/envsdd-benchmarking-environmental-sound-deepfake-detection.md) | Han Yin et al. | Interspeech | 21 |
 | 2025 | [Generalizable Audio Deepfake Detection via Latent Space Refinement and Augmentation](https://arxiv.org/abs/2501.14240) · [📝 요약](../summaries/generalizable-audio-deepfake-detection-via-latent-space-refinement-and-augmentat.md) | Wen Huang et al. | IEEE International Conference on Acoustics, Speech, and Signal Processing | 19 |
