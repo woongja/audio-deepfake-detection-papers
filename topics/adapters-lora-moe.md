@@ -1,6 +1,6 @@
 # Adapters, LoRA & MoE
 
-> 31 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-15
+> 31 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-16
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|

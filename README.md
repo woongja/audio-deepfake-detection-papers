@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1434-blue) ![updated](https://img.shields.io/badge/updated-2026--12--15-green)
+![papers](https://img.shields.io/badge/papers-1436-blue) ![updated](https://img.shields.io/badge/updated-2026--12--16-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -12,23 +12,23 @@ Generated from a personally maintained research corpus.
 - [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (617)
 - [Detection Architectures & Encoders](topics/architectures.md) (260)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
-- [LLM-Based Detection](topics/llm-based.md) (27)
+- [LLM-Based Detection](topics/llm-based.md) (28)
 - [Explainability & Attribution](topics/xai-explainability.md) (124)
 - [Noise & Real-World Robustness](topics/noise-robustness.md) (145)
-- [Generalization & OOD](topics/generalization-ood.md) (505)
+- [Generalization & OOD](topics/generalization-ood.md) (506)
 - [Neural Codec Deepfakes](topics/codec-deepfake.md) (85)
 - [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (88)
 - [Datasets & Corpora](topics/datasets.md) (147)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
-- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (165)
+- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (166)
 - [Speech Synthesis & Conversion (Attack Side)](topics/synthesis-attack-side.md) (11)
 - [Surveys & Reviews](topics/surveys.md) (37)
 - [Training Objectives & Losses](topics/training-objectives.md) (202)
 - [Continual & Federated Learning](topics/continual-federated.md) (18)
-- [Adversarial Attacks & Robustness Testing](topics/adversarial.md) (43)
+- [Adversarial Attacks & Robustness Testing](topics/adversarial.md) (44)
 - [Challenge Systems & Fusion](topics/systems-fusion.md) (134)
 - [Transfer & Domain Adaptation](topics/transfer-adaptation.md) (68)
-- [Cross-Domain & Multimodal](topics/cross-domain-multimodal.md) (89)
+- [Cross-Domain & Multimodal](topics/cross-domain-multimodal.md) (90)
 
 ## Latest 30 Papers
 
@@ -36,6 +36,8 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
+| 2026-12-14 | [ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection](https://arxiv.org/abs/2612.21950) | > **제출일:** 2026-12-14 | [📝](summaries/elma-event-based-visual-speaker-verification-with-physics-guided-replay-detectio.md) |  |
+| 2026-12-13 | [ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?](https://arxiv.org/abs/2612.20888) | Yuankun Xie et al. | [📝](summaries/replaybench-can-audio-large-language-models-detect-speech-deepfakes-and-replay-a.md) |  |
 | 2026-12-10 | [Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework](https://arxiv.org/abs/2612.17114) | Xi Xuan et al. | [📝](summaries/disentangled-deepfake-source-verification-unified-formulation-and-hyperbolic-emb.md) |  |
 | 2026-12-10 | [SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection](https://arxiv.org/abs/2612.17016) | Xiaoxuan Guo et al. | [📝](summaries/srdf-a-benchmark-for-stereo-reconstruction-deepfake-detection.md) |  |
 | 2026-12-10 | [Off with Their Heads: A Head-Level Study of Speech SSL Spoof Detectors](https://arxiv.org/abs/2612.16817) | Mohamed Mallat et al. | [📝](summaries/off-with-their-heads-a-head-level-study-of-speech-ssl-spoof-detectors.md) |  |
@@ -64,14 +66,12 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-20 | [Neural Defend ARCAS Ranks #1 in Global Audio Deepfake Detection – ARCAS on the Podonos Independent Leaderboard](https://arxiv.org/abs/2611.27215) | Sivashankar Selvarajan et al. | [📝](summaries/neural-defend-arcas-ranks-1-in-global-audio-deepfake-detection-arcas-on-the-podo.md) |  |
 | 2026-11-19 | [Towards Robust Partial-Edit Deepfake Localization: An Edit- and Generator-Conditioned Analysis](https://arxiv.org/abs/2611.26903) | > **제출일:** 2026-11-19 | [📝](summaries/towards-robust-partial-edit-deepfake-localization-an-edit-and-generator-conditio.md) |  |
 | 2026-11-17 | [Robust DOA Estimation for GNSS-like Signals Under Jamming: A Rotation-Enhanced SWN-MUSIC Approach](https://arxiv.org/abs/2611.22574) | > **제출일:** 2026-11-17 | [📝](summaries/robust-doa-estimation-for-gnss-like-signals-under-jamming-a-rotation-enhanced-sw.md) |  |
-| 2026-11-16 | [Progressive Layer-wise Supervision: Deep-to-Shallow Supervision Annealing for Efficient and Robust Speech Deepfake Detection](https://arxiv.org/abs/2611.20630) | Hoan My Tran et al. | [📝](summaries/progressive-layer-wise-supervision-deep-to-shallow-supervision-annealing-for-eff.md) |  |
-| 2026-11-09 | [Which Acoustic Features Survive Compression? Tracker-Estimated First-Formant Statistics for Codec-Robust Audio Deepfake Detection](https://arxiv.org/abs/2611.13258) | Yash Sukhdeve et al. | [📝](summaries/which-acoustic-features-survive-compression-tracker-estimated-first-formant-stat.md) |  |
 
 ## Papers per Year
 
 | Year | Papers |
 |---|---|
-| 2026 | 288 |
+| 2026 | 290 |
 | 2025 | 304 |
 | 2024 | 217 |
 | 2023 | 146 |
