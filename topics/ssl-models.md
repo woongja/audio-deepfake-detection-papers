@@ -1,6 +1,6 @@
 # SSL Front-Ends (wav2vec2 / WavLM / HuBERT)
 
-> 257 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-16
+> 258 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-17
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -92,6 +92,7 @@
 | 2026 | [Multiple Instance Learning for Interpretable Frame-Dependent Synthetic Speech Detection](https://arxiv.org/abs/2612.07309) · [📝 요약](../summaries/multiple-instance-learning-for-interpretable-frame-dependent-synthetic-speech-de.md) | Eros Roselló et al. | arXiv |  |
 | 2026 | [A Geometric Lens on Cross-Corpus Transferability for Speech Deepfake Detection](https://arxiv.org/abs/2612.15993) · [📝 요약](../summaries/a-geometric-lens-on-cross-corpus-transferability-for-speech-deepfake-detection.md) | Viola Negroni et al. | arXiv |  |
 | 2026 | [Off with Their Heads: A Head-Level Study of Speech SSL Spoof Detectors](https://arxiv.org/abs/2612.16817) · [📝 요약](../summaries/off-with-their-heads-a-head-level-study-of-speech-ssl-spoof-detectors.md) | Mohamed Mallat et al. | arXiv |  |
+| 2026 | [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) · [📝 요약](../summaries/aasist4-a-large-scale-study-of-speech-deepfake-detection-across-foundation-model.md) | Kirill Borodin et al. | arXiv |  |
 | 2025 | [Nes2Net: A Lightweight Nested Architecture for Foundation Model Driven Speech Anti-spoofing](https://arxiv.org/abs/2504.05657) · [📝 요약](../summaries/nes2net-a-lightweight-nested-architecture-for-foundation-model-driven-speech-ant.md) | Tianchi Liu et al. | IEEE Transactions on Information Forensics and Security | 26 |
 | 2025 | [Comprehensive Layer-wise Analysis of SSL Models for Audio Deepfake Detection](https://arxiv.org/abs/2502.03559) · [📝 요약](../summaries/comprehensive-layer-wise-analysis-of-ssl-models-for-audio-deepfake-detection.md) | Y. E. Kheir et al. | North American Chapter of the Association for Computational Linguistics | 25 |
 | 2025 | [EnvSDD: Benchmarking Environmental Sound Deepfake Detection](https://arxiv.org/abs/2505.19203) · [📝 요약](../summaries/envsdd-benchmarking-environmental-sound-deepfake-detection.md) | Han Yin et al. | Interspeech | 21 |

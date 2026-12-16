@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1436-blue) ![updated](https://img.shields.io/badge/updated-2026--12--16-green)
+![papers](https://img.shields.io/badge/papers-1437-blue) ![updated](https://img.shields.io/badge/updated-2026--12--17-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -8,9 +8,9 @@ Generated from a personally maintained research corpus.
 
 ## Topics
 
-- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (257)
+- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (258)
 - [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (617)
-- [Detection Architectures & Encoders](topics/architectures.md) (260)
+- [Detection Architectures & Encoders](topics/architectures.md) (261)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
 - [LLM-Based Detection](topics/llm-based.md) (28)
 - [Explainability & Attribution](topics/xai-explainability.md) (124)
@@ -20,7 +20,7 @@ Generated from a personally maintained research corpus.
 - [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (88)
 - [Datasets & Corpora](topics/datasets.md) (147)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
-- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (166)
+- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (167)
 - [Speech Synthesis & Conversion (Attack Side)](topics/synthesis-attack-side.md) (11)
 - [Surveys & Reviews](topics/surveys.md) (37)
 - [Training Objectives & Losses](topics/training-objectives.md) (202)
@@ -36,6 +36,7 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
+| 2026-12-14 | [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) | Kirill Borodin et al. | [📝](summaries/aasist4-a-large-scale-study-of-speech-deepfake-detection-across-foundation-model.md) |  |
 | 2026-12-14 | [ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection](https://arxiv.org/abs/2612.21950) | > **제출일:** 2026-12-14 | [📝](summaries/elma-event-based-visual-speaker-verification-with-physics-guided-replay-detectio.md) |  |
 | 2026-12-13 | [ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?](https://arxiv.org/abs/2612.20888) | Yuankun Xie et al. | [📝](summaries/replaybench-can-audio-large-language-models-detect-speech-deepfakes-and-replay-a.md) |  |
 | 2026-12-10 | [Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework](https://arxiv.org/abs/2612.17114) | Xi Xuan et al. | [📝](summaries/disentangled-deepfake-source-verification-unified-formulation-and-hyperbolic-emb.md) |  |
@@ -65,13 +66,12 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-20 | [Benchmarking Neural Defend ARCAS 290M: A Foundation Model for AI-Generated Audio Detection](https://arxiv.org/abs/2611.27784) | Sivashankar Selvarajan et al. | [📝](summaries/benchmarking-neural-defend-arcas-290m-a-foundation-model-for-ai-generated-audio.md) |  |
 | 2026-11-20 | [Neural Defend ARCAS Ranks #1 in Global Audio Deepfake Detection – ARCAS on the Podonos Independent Leaderboard](https://arxiv.org/abs/2611.27215) | Sivashankar Selvarajan et al. | [📝](summaries/neural-defend-arcas-ranks-1-in-global-audio-deepfake-detection-arcas-on-the-podo.md) |  |
 | 2026-11-19 | [Towards Robust Partial-Edit Deepfake Localization: An Edit- and Generator-Conditioned Analysis](https://arxiv.org/abs/2611.26903) | > **제출일:** 2026-11-19 | [📝](summaries/towards-robust-partial-edit-deepfake-localization-an-edit-and-generator-conditio.md) |  |
-| 2026-11-17 | [Robust DOA Estimation for GNSS-like Signals Under Jamming: A Rotation-Enhanced SWN-MUSIC Approach](https://arxiv.org/abs/2611.22574) | > **제출일:** 2026-11-17 | [📝](summaries/robust-doa-estimation-for-gnss-like-signals-under-jamming-a-rotation-enhanced-sw.md) |  |
 
 ## Papers per Year
 
 | Year | Papers |
 |---|---|
-| 2026 | 290 |
+| 2026 | 291 |
 | 2025 | 304 |
 | 2024 | 217 |
 | 2023 | 146 |
