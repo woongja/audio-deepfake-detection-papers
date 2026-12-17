@@ -1,6 +1,6 @@
 # LLM-Based Detection
 
-> 28 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-17
+> 28 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-18
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
