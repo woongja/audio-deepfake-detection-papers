@@ -1,6 +1,6 @@
 # Explainability & Attribution
 
-> 124 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-18
+> 125 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-19
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -62,6 +62,7 @@
 | 2026 | [A Head-Level Investigative Study of Self-Supervised Backbones for Synthetic Speech Detection](https://arxiv.org/abs/2611.34426) · [📝 요약](../summaries/a-head-level-investigative-study-of-self-supervised-backbones-for-synthetic-spee.md) | Mohamed Mallat et al. | arXiv |  |
 | 2026 | [Multiple Instance Learning for Interpretable Frame-Dependent Synthetic Speech Detection](https://arxiv.org/abs/2612.07309) · [📝 요약](../summaries/multiple-instance-learning-for-interpretable-frame-dependent-synthetic-speech-de.md) | Eros Roselló et al. | arXiv |  |
 | 2026 | [Off with Their Heads: A Head-Level Study of Speech SSL Spoof Detectors](https://arxiv.org/abs/2612.16817) · [📝 요약](../summaries/off-with-their-heads-a-head-level-study-of-speech-ssl-spoof-detectors.md) | Mohamed Mallat et al. | arXiv |  |
+| 2026 | [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) · [📝 요약](../summaries/ungrounded-spans-and-unverified-claims-auditing-and-aligning-explain-then-decide.md) | Yunlong Wang et al. | arXiv |  |
 | 2025 | [Forensic deepfake audio detection using segmental speech features](https://arxiv.org/abs/2505.13847) · [📝 요약](../summaries/forensic-deepfake-audio-detection-using-segmental-speech-features.md) | Tianle Yang et al. | Forensic Science International | 12 |
 | 2025 | [Deep Fake Audio Detection Using a Hybrid CNN-BiLSTM Model with Attention Mechanism](https://www.semanticscholar.org/paper/84443458975c8336c2a9bda5322b7bd46215323d) | Shubham Chapagain et al. | KEC Conference 2025 (InJET Special Issue) | 10 |
 | 2025 | [Pitch Imperfect: Detecting Audio Deepfakes Through Acoustic Prosodic Analysis](https://arxiv.org/abs/2502.14726) · [📝 요약](../summaries/pitch-imperfect-detecting-audio-deepfakes-through-acoustic-prosodic-analysis.md) | Kevin Warren et al. | arXiv | 9 |

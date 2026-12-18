@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1438-blue) ![updated](https://img.shields.io/badge/updated-2026--12--18-green)
+![papers](https://img.shields.io/badge/papers-1440-blue) ![updated](https://img.shields.io/badge/updated-2026--12--19-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -12,12 +12,12 @@ Generated from a personally maintained research corpus.
 - [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (617)
 - [Detection Architectures & Encoders](topics/architectures.md) (261)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
-- [LLM-Based Detection](topics/llm-based.md) (28)
-- [Explainability & Attribution](topics/xai-explainability.md) (124)
-- [Noise & Real-World Robustness](topics/noise-robustness.md) (145)
-- [Generalization & OOD](topics/generalization-ood.md) (507)
-- [Neural Codec Deepfakes](topics/codec-deepfake.md) (85)
-- [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (88)
+- [LLM-Based Detection](topics/llm-based.md) (30)
+- [Explainability & Attribution](topics/xai-explainability.md) (125)
+- [Noise & Real-World Robustness](topics/noise-robustness.md) (146)
+- [Generalization & OOD](topics/generalization-ood.md) (508)
+- [Neural Codec Deepfakes](topics/codec-deepfake.md) (86)
+- [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (89)
 - [Datasets & Corpora](topics/datasets.md) (147)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
 - [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (168)
@@ -36,6 +36,8 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
+| 2026-12-17 | [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) | Yunlong Wang et al. | [📝](summaries/ungrounded-spans-and-unverified-claims-auditing-and-aligning-explain-then-decide.md) |  |
+| 2026-12-16 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) | Chandan Karadagur Ananda Reddy et al. |  |  |
 | 2026-12-15 | [Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods](https://arxiv.org/abs/2612.25574) | Adéla Skryjová et al. | [📝](summaries/deepfake-speech-detection-in-german-the-effects-of-bona-fide-speech-sources-and.md) |  |
 | 2026-12-14 | [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) | Kirill Borodin et al. | [📝](summaries/aasist4-a-large-scale-study-of-speech-deepfake-detection-across-foundation-model.md) |  |
 | 2026-12-14 | [ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection](https://arxiv.org/abs/2612.21950) | > **제출일:** 2026-12-14 | [📝](summaries/elma-event-based-visual-speaker-verification-with-physics-guided-replay-detectio.md) |  |
@@ -64,14 +66,12 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-21 | [MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake](https://arxiv.org/abs/2611.31301) | > **제출일:** 2026-11-21 | [📝](summaries/mozaic-an-audio-video-deepfake-benchmark-for-telling-what-is-fake.md) |  |
 | 2026-11-21 | [Spoof Localization as Boundary Regression](https://arxiv.org/abs/2611.29085) | Yixuan Xiao et al. | [📝](summaries/spoof-localization-as-boundary-regression.md) |  |
 | 2026-11-21 | [Training Speech Deepfake Detectors against Worst-Case Filters: Gains, Costs and Limits](https://arxiv.org/abs/2611.28718) | Ali Alavi | [📝](summaries/training-speech-deepfake-detectors-against-worst-case-filters-gains-costs-and-li.md) |  |
-| 2026-11-20 | [Benchmarking Neural Defend ARCAS 290M: A Foundation Model for AI-Generated Audio Detection](https://arxiv.org/abs/2611.27784) | Sivashankar Selvarajan et al. | [📝](summaries/benchmarking-neural-defend-arcas-290m-a-foundation-model-for-ai-generated-audio.md) |  |
-| 2026-11-20 | [Neural Defend ARCAS Ranks #1 in Global Audio Deepfake Detection – ARCAS on the Podonos Independent Leaderboard](https://arxiv.org/abs/2611.27215) | Sivashankar Selvarajan et al. | [📝](summaries/neural-defend-arcas-ranks-1-in-global-audio-deepfake-detection-arcas-on-the-podo.md) |  |
 
 ## Papers per Year
 
 | Year | Papers |
 |---|---|
-| 2026 | 292 |
+| 2026 | 294 |
 | 2025 | 304 |
 | 2024 | 217 |
 | 2023 | 146 |

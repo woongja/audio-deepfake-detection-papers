@@ -1,6 +1,6 @@
 # LLM-Based Detection
 
-> 28 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-18
+> 30 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-19
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -28,6 +28,8 @@
 | 2026 | [VeriSpoof: Beyond Real or Fake with One Audio LLM](https://arxiv.org/abs/2611.04634) · [📝 요약](../summaries/verispoof-beyond-real-or-fake-with-one-audio-llm.md) | Yang Xiao et al. | arXiv |  |
 | 2026 | [LABBA: LLM-Assisted Behavioral Biometric Authentication](https://arxiv.org/abs/2611.08343) · [📝 요약](../summaries/labba-llm-assisted-behavioral-biometric-authentication.md) | > **제출일:** 2026-11-05 | arXiv |  |
 | 2026 | [ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?](https://arxiv.org/abs/2612.20888) · [📝 요약](../summaries/replaybench-can-audio-large-language-models-detect-speech-deepfakes-and-replay-a.md) | Yuankun Xie et al. | arXiv |  |
+| 2026 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) | Chandan Karadagur Ananda Reddy et al. | arXiv |  |
+| 2026 | [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) · [📝 요약](../summaries/ungrounded-spans-and-unverified-claims-auditing-and-aligning-explain-then-decide.md) | Yunlong Wang et al. | arXiv |  |
 | 2025 | [𝒜LLM4ADD: Unlocking the Capabilities of Audio Large Language Models for Audio Deepfake Detection](https://www.semanticscholar.org/paper/ed3bd8bccc63e59e45d938ae864ab08f360a8137) | Hao Gu et al. | arXiv.org | 5 |
 | 2025 | [IndicFake Meets SAFARI-LLM: Unifying Semantic and Acoustic Intelligence for Multilingual Deepfake Detection](https://www.semanticscholar.org/paper/2f61a3fdb350795e50d0849fd686863fb056ba8e) | Rishabh Ranjan et al. | Trans. Mach. Learn. Res. | 2 |
 | 2025 | ALLM4ADD: Unlocking the Capabilities of Audio Large Language Models for Audio Deepfake Detection | Hao Gu | ACM MM 2025 |  |
