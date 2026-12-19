@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1440-blue) ![updated](https://img.shields.io/badge/updated-2026--12--19-green)
+![papers](https://img.shields.io/badge/papers-1440-blue) ![updated](https://img.shields.io/badge/updated-2026--12--20-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -10,13 +10,13 @@ Generated from a personally maintained research corpus.
 
 - [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (259)
 - [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (617)
-- [Detection Architectures & Encoders](topics/architectures.md) (261)
+- [Detection Architectures & Encoders](topics/architectures.md) (262)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
-- [LLM-Based Detection](topics/llm-based.md) (30)
+- [LLM-Based Detection](topics/llm-based.md) (29)
 - [Explainability & Attribution](topics/xai-explainability.md) (125)
-- [Noise & Real-World Robustness](topics/noise-robustness.md) (146)
+- [Noise & Real-World Robustness](topics/noise-robustness.md) (145)
 - [Generalization & OOD](topics/generalization-ood.md) (508)
-- [Neural Codec Deepfakes](topics/codec-deepfake.md) (86)
+- [Neural Codec Deepfakes](topics/codec-deepfake.md) (85)
 - [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (89)
 - [Datasets & Corpora](topics/datasets.md) (147)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
@@ -24,7 +24,7 @@ Generated from a personally maintained research corpus.
 - [Speech Synthesis & Conversion (Attack Side)](topics/synthesis-attack-side.md) (11)
 - [Surveys & Reviews](topics/surveys.md) (37)
 - [Training Objectives & Losses](topics/training-objectives.md) (202)
-- [Continual & Federated Learning](topics/continual-federated.md) (18)
+- [Continual & Federated Learning](topics/continual-federated.md) (19)
 - [Adversarial Attacks & Robustness Testing](topics/adversarial.md) (44)
 - [Challenge Systems & Fusion](topics/systems-fusion.md) (134)
 - [Transfer & Domain Adaptation](topics/transfer-adaptation.md) (68)
@@ -37,7 +37,7 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
 | 2026-12-17 | [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) | Yunlong Wang et al. | [📝](summaries/ungrounded-spans-and-unverified-claims-auditing-and-aligning-explain-then-decide.md) |  |
-| 2026-12-16 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) | Chandan Karadagur Ananda Reddy et al. |  |  |
+| 2026-12-16 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) | Chandan Karadagur Ananda Reddy et al. | [📝](summaries/gemjev-eg2-extensible-single-pass-audio-decisions-with-typed-decision-tokens-on.md) |  |
 | 2026-12-15 | [Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods](https://arxiv.org/abs/2612.25574) | Adéla Skryjová et al. | [📝](summaries/deepfake-speech-detection-in-german-the-effects-of-bona-fide-speech-sources-and.md) |  |
 | 2026-12-14 | [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) | Kirill Borodin et al. | [📝](summaries/aasist4-a-large-scale-study-of-speech-deepfake-detection-across-foundation-model.md) |  |
 | 2026-12-14 | [ELMA: Event-Based Visual Speaker Verification with Physics-Guided Replay Detection](https://arxiv.org/abs/2612.21950) | > **제출일:** 2026-12-14 | [📝](summaries/elma-event-based-visual-speaker-verification-with-physics-guided-replay-detectio.md) |  |

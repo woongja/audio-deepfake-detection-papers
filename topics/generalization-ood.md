@@ -1,6 +1,6 @@
 # Generalization & OOD
 
-> 508 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-19
+> 508 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-20
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -144,7 +144,7 @@
 | 2026 | [SRDF: A Benchmark for Stereo Reconstruction Deepfake Detection](https://arxiv.org/abs/2612.17016) · [📝 요약](../summaries/srdf-a-benchmark-for-stereo-reconstruction-deepfake-detection.md) | Xiaoxuan Guo et al. | arXiv |  |
 | 2026 | [ReplayBench: Can Audio Large Language Models Detect Speech Deepfakes and Replay Attacks?](https://arxiv.org/abs/2612.20888) · [📝 요약](../summaries/replaybench-can-audio-large-language-models-detect-speech-deepfakes-and-replay-a.md) | Yuankun Xie et al. | arXiv |  |
 | 2026 | [Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods](https://arxiv.org/abs/2612.25574) · [📝 요약](../summaries/deepfake-speech-detection-in-german-the-effects-of-bona-fide-speech-sources-and.md) | Adéla Skryjová et al. | arXiv |  |
-| 2026 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) | Chandan Karadagur Ananda Reddy et al. | arXiv |  |
+| 2026 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) · [📝 요약](../summaries/gemjev-eg2-extensible-single-pass-audio-decisions-with-typed-decision-tokens-on.md) | Chandan Karadagur Ananda Reddy et al. | arXiv |  |
 | 2025 | [Transferable Adversarial Attacks on Audio Deepfake Detection](https://arxiv.org/abs/2501.11902) · [📝 요약](../summaries/transferable-adversarial-attacks-on-audio-deepfake-detection.md) | Muhammad Umar Farooq et al. | 2025 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW) | 22 |
 | 2025 | [EnvSDD: Benchmarking Environmental Sound Deepfake Detection](https://arxiv.org/abs/2505.19203) · [📝 요약](../summaries/envsdd-benchmarking-environmental-sound-deepfake-detection.md) | Han Yin et al. | Interspeech | 21 |
 | 2025 | [Generalizable Audio Deepfake Detection via Latent Space Refinement and Augmentation](https://arxiv.org/abs/2501.14240) · [📝 요약](../summaries/generalizable-audio-deepfake-detection-via-latent-space-refinement-and-augmentat.md) | Wen Huang et al. | IEEE International Conference on Acoustics, Speech, and Signal Processing | 19 |

@@ -1,6 +1,6 @@
 # Detection Architectures & Encoders
 
-> 261 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-19
+> 262 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-20
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@
 | 2026 | [Ultrasound Watermark: Real-time Acoustic Watermarking against Voice Scams on Smartphones](https://arxiv.org/abs/2611.30106) · [📝 요약](../summaries/ultrasound-watermark-real-time-acoustic-watermarking-against-voice-scams-on-smar.md) | Renzhi Hao et al. | arXiv |  |
 | 2026 | [Clustering-Free End-to-End Spoof Diarization with Encoder-Decoder Attractors](https://arxiv.org/abs/2611.37187) · [📝 요약](../summaries/clustering-free-end-to-end-spoof-diarization-with-encoder-decoder-attractors.md) | Bongsu Jung et al. | NeurIPS 2026 |  |
 | 2026 | [AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks](https://arxiv.org/abs/2612.23279) · [📝 요약](../summaries/aasist4-a-large-scale-study-of-speech-deepfake-detection-across-foundation-model.md) | Kirill Borodin et al. | arXiv |  |
+| 2026 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) · [📝 요약](../summaries/gemjev-eg2-extensible-single-pass-audio-decisions-with-typed-decision-tokens-on.md) | Chandan Karadagur Ananda Reddy et al. | arXiv |  |
 | 2025 | [Nes2Net: A Lightweight Nested Architecture for Foundation Model Driven Speech Anti-spoofing](https://arxiv.org/abs/2504.05657) · [📝 요약](../summaries/nes2net-a-lightweight-nested-architecture-for-foundation-model-driven-speech-ant.md) | Tianchi Liu et al. | IEEE Transactions on Information Forensics and Security | 26 |
 | 2025 | [Wave-Spectrogram Cross-Modal Aggregation for Audio Deepfake Detection](https://www.semanticscholar.org/paper/66e254939cb8e364d5f4660d4260559ce3b29ed5) | Zehui Jin et al. | ICASSP 2025 | 16 |
 | 2025 | [BiCrossMamba-ST: Speech Deepfake Detection with Bidirectional Mamba Spectro-Temporal Cross-Attention](https://arxiv.org/abs/2505.13930) · [📝 요약](../summaries/bicrossmamba-st-speech-deepfake-detection-with-bidirectional-mamba-spectro-tempo.md) | Y. E. Kheir et al. | Interspeech | 10 |

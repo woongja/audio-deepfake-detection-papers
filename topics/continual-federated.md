@@ -1,6 +1,6 @@
 # Continual & Federated Learning
 
-> 18 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-19
+> 19 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-20
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
@@ -10,6 +10,7 @@
 | 2026 | [SE-ADD: Self-Evolving Audio Deepfake Detection with Mistake-Driven Supervision](https://arxiv.org/abs/2609.39679) · [📝 요약](../summaries/se-add-self-evolving-audio-deepfake-detection-with-mistake-driven-supervision.md) | Rong Wan et al. | arXiv |  |
 | 2026 | [FedCFM: Federated Continual Domain Generalization for Fake Speech Detection via Conditional Flow Matching](https://arxiv.org/abs/2610.01242) · [📝 요약](../summaries/fedcfm-federated-continual-domain-generalization-for-fake-speech-detection-via-c.md) | Yingjian Yu et al. | arXiv |  |
 | 2026 | [A Federated Deepfake Speech Detection Method Based on Layer-Wise Center-Guided Weighting Aggregation](https://arxiv.org/abs/2610.01259) · [📝 요약](../summaries/a-federated-deepfake-speech-detection-method-based-on-layer-wise-center-guided-w.md) | Yingjian Yu et al. | arXiv |  |
+| 2026 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) · [📝 요약](../summaries/gemjev-eg2-extensible-single-pass-audio-decisions-with-typed-decision-tokens-on.md) | Chandan Karadagur Ananda Reddy et al. | arXiv |  |
 | 2025 | [Continual Unsupervised Domain Adaptation for Audio Deepfake Detection](https://www.semanticscholar.org/paper/f4bcd1a20f8250a22b8cf6ebdfbb486823c88d46) | Xiaohuan Chen et al. | ICASSP 2025 | 9 |
 | 2025 | [Listen, Analyze, and Adapt to Learn New Attacks: An Exemplar-Free Class Incremental Learning Method for Audio Deepfake Source Tracing](https://arxiv.org/abs/2505.14601) · [📝 요약](../summaries/listen-analyze-and-adapt-to-learn-new-attacks-an-exemplar-free-class-incremental.md) | Yang Xiao et al. | Interspeech | 4 |
 | 2025 | [Rehearsal with Auxiliary-Informed Sampling for Audio Deepfake Detection](https://arxiv.org/abs/2505.24486) · [📝 요약](../summaries/rehearsal-with-auxiliary-informed-sampling-for-audio-deepfake-detection.md) | F. Febrinanto et al. | Interspeech | 2 |
