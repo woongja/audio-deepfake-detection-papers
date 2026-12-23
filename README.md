@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1440-blue) ![updated](https://img.shields.io/badge/updated-2026--12--23-green)
+![papers](https://img.shields.io/badge/papers-1442-blue) ![updated](https://img.shields.io/badge/updated-2026--12--24-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
@@ -8,19 +8,19 @@ Generated from a personally maintained research corpus.
 
 ## Topics
 
-- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (259)
+- [SSL Front-Ends (wav2vec2 / WavLM / HuBERT)](topics/ssl-models.md) (260)
 - [Spectral & Signal-Processing Front-Ends](topics/spectral-frontends.md) (617)
-- [Detection Architectures & Encoders](topics/architectures.md) (262)
+- [Detection Architectures & Encoders](topics/architectures.md) (263)
 - [Adapters, LoRA & MoE](topics/adapters-lora-moe.md) (31)
 - [LLM-Based Detection](topics/llm-based.md) (29)
 - [Explainability & Attribution](topics/xai-explainability.md) (125)
 - [Noise & Real-World Robustness](topics/noise-robustness.md) (145)
-- [Generalization & OOD](topics/generalization-ood.md) (508)
+- [Generalization & OOD](topics/generalization-ood.md) (510)
 - [Neural Codec Deepfakes](topics/codec-deepfake.md) (85)
 - [Temporal Localization & Partial Spoof](topics/temporal-localization.md) (89)
-- [Datasets & Corpora](topics/datasets.md) (147)
+- [Datasets & Corpora](topics/datasets.md) (148)
 - [Data Augmentation & Curation](topics/data-augmentation.md) (124)
-- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (168)
+- [Evaluation, Metrics & Benchmarks](topics/evaluation-benchmarks.md) (169)
 - [Speech Synthesis & Conversion (Attack Side)](topics/synthesis-attack-side.md) (11)
 - [Surveys & Reviews](topics/surveys.md) (37)
 - [Training Objectives & Losses](topics/training-objectives.md) (202)
@@ -36,6 +36,8 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 
 | Date | Title | First Author | Summary | Citations |
 |---|---|---|---|---|
+| 2026-12-22 | [Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670) | Magdalena Gołębiowska et al. | [📝](summaries/right-tool-for-the-right-task-detecting-emotive-deepfakes-using-emotive-features.md) |  |
+| 2026-12-21 | [One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection](https://arxiv.org/abs/2612.35993) | Surya Subramani et al. | [📝](summaries/one-free-knob-sampling-temperature-as-an-untested-axis-in-speech-deepfake-detect.md) |  |
 | 2026-12-17 | [Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection](https://arxiv.org/abs/2612.28147) | Yunlong Wang et al. | [📝](summaries/ungrounded-spans-and-unverified-claims-auditing-and-aligning-explain-then-decide.md) |  |
 | 2026-12-16 | [Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2](https://arxiv.org/abs/2612.27526) | Chandan Karadagur Ananda Reddy et al. | [📝](summaries/gemjev-eg2-extensible-single-pass-audio-decisions-with-typed-decision-tokens-on.md) |  |
 | 2026-12-15 | [Deepfake Speech Detection in German: The Effects of Bona Fide Speech Sources and Synthesis Methods](https://arxiv.org/abs/2612.25574) | Adéla Skryjová et al. | [📝](summaries/deepfake-speech-detection-in-german-the-effects-of-bona-fide-speech-sources-and.md) |  |
@@ -64,13 +66,12 @@ _Date = arXiv submission date (falls back to YYYY-MM if unavailable)._
 | 2026-11-23 | [Characterizing Frozen SSL Encoders and Backends for Cross-Domain Speech Deepfake Detection](https://arxiv.org/abs/2611.29865) | Benjamin Hurt et al. | [📝](summaries/characterizing-frozen-ssl-encoders-and-backends-for-cross-domain-speech-deepfake.md) |  |
 | 2026-11-22 | [SWIFT: A Handcrafted, Arithmetic-Minimal FPGA Engine for Real-Time Audio Deepfake Detection](https://arxiv.org/abs/2611.29315) | Chirantan Banerjee et al. | [📝](summaries/swift-a-handcrafted-arithmetic-minimal-fpga-engine-for-real-time-audio-deepfake.md) |  |
 | 2026-11-21 | [MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake](https://arxiv.org/abs/2611.31301) | > **제출일:** 2026-11-21 | [📝](summaries/mozaic-an-audio-video-deepfake-benchmark-for-telling-what-is-fake.md) |  |
-| 2026-11-21 | [Spoof Localization as Boundary Regression](https://arxiv.org/abs/2611.29085) | Yixuan Xiao et al. | [📝](summaries/spoof-localization-as-boundary-regression.md) |  |
-| 2026-11-21 | [Training Speech Deepfake Detectors against Worst-Case Filters: Gains, Costs and Limits](https://arxiv.org/abs/2611.28718) | Ali Alavi | [📝](summaries/training-speech-deepfake-detectors-against-worst-case-filters-gains-costs-and-li.md) |  |
 
 ## Papers per Year
 
 | Year | Papers |
 |---|---|
+| 2027 | 2 |
 | 2026 | 294 |
 | 2025 | 304 |
 | 2024 | 217 |

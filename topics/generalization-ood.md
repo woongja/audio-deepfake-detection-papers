@@ -1,9 +1,11 @@
 # Generalization & OOD
 
-> 508 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-23
+> 510 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-24
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
+| 2027 | [One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection](https://arxiv.org/abs/2612.35993) · [📝 요약](../summaries/one-free-knob-sampling-temperature-as-an-untested-axis-in-speech-deepfake-detect.md) | Surya Subramani et al. | IEEE ICCE |  |
+| 2027 | [Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670) · [📝 요약](../summaries/right-tool-for-the-right-task-detecting-emotive-deepfakes-using-emotive-features.md) | Magdalena Gołębiowska et al. | IUI '27 |  |
 | 2026 | [Investigating voiced and unvoiced regions of speech for audio deepfake detection](https://www.semanticscholar.org/paper/9f5b468328520d6b99a0c6c7dc9aed6e48baecad) | Ganesh Sivaraman et al. | IEEE International Conference on Acoustics, Speech, and Signal Processing | 10 |
 | 2026 | [Analyzing Reasoning Shifts in Audio Deepfake Detection under Adversarial Attacks: The Reasoning Tax versus Shield Bifurcation](https://arxiv.org/abs/2601.03615) · [📝 요약](../summaries/analyzing-reasoning-shifts-in-audio-deepfake-detection-under-adversarial-attacks.md) | Binh Nguyen et al. | arXiv | 4 |
 | 2026 | [ESDD2: Environment-Aware Speech and Sound Deepfake Detection Challenge Evaluation Plan](https://arxiv.org/abs/2601.07303) · [📝 요약](../summaries/esdd2-environment-aware-speech-and-sound-deepfake-detection-challenge-evaluation.md) | Xueping Zhang et al. | ICME 2026 Grand Challenge (평가 계획서, arXiv) | 4 |

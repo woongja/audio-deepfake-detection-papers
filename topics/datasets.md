@@ -1,9 +1,10 @@
 # Datasets & Corpora
 
-> 147 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-23
+> 148 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-24
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
+| 2027 | [One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection](https://arxiv.org/abs/2612.35993) · [📝 요약](../summaries/one-free-knob-sampling-temperature-as-an-untested-axis-in-speech-deepfake-detect.md) | Surya Subramani et al. | IEEE ICCE |  |
 | 2026 | [ESDD2: Environment-Aware Speech and Sound Deepfake Detection Challenge Evaluation Plan](https://arxiv.org/abs/2601.07303) · [📝 요약](../summaries/esdd2-environment-aware-speech-and-sound-deepfake-detection-challenge-evaluation.md) | Xueping Zhang et al. | ICME 2026 Grand Challenge (평가 계획서, arXiv) | 4 |
 | 2026 | [PhonemeDF: A Synthetic Speech Dataset for Audio Deepfake Detection and Naturalness Evaluation](https://arxiv.org/abs/2603.15037) · [📝 요약](../summaries/phonemedf-a-synthetic-speech-dataset-for-audio-deepfake-detection-and-naturalnes.md) | Vamshi Nallaguntla et al. | arXiv | 3 |
 | 2026 | [RTCFake: Speech Deepfake Detection in Real-Time Communication](https://arxiv.org/abs/2604.23742) · [📝 요약](../summaries/rtcfake-speech-deepfake-detection-in-real-time-communication.md) | Jun Xue et al. | arXiv | 1 |

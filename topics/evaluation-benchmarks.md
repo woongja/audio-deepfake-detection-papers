@@ -1,9 +1,10 @@
 # Evaluation, Metrics & Benchmarks
 
-> 168 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-23
+> 169 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-24
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
+| 2027 | [One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection](https://arxiv.org/abs/2612.35993) · [📝 요약](../summaries/one-free-knob-sampling-temperature-as-an-untested-axis-in-speech-deepfake-detect.md) | Surya Subramani et al. | IEEE ICCE |  |
 | 2026 | [Shortcut Learning in Binary Classifier Black Boxes: Applications to Voice Anti-Spoofing and Biometrics](https://arxiv.org/abs/2601.17782) · [📝 요약](../summaries/shortcut-learning-in-binary-classifier-black-boxes-applications-to-voice-anti-sp.md) | Md. Sahidullah et al. | IEEE Journal on Selected Topics in Signal Processing | 7 |
 | 2026 | [ESDD2: Environment-Aware Speech and Sound Deepfake Detection Challenge Evaluation Plan](https://arxiv.org/abs/2601.07303) · [📝 요약](../summaries/esdd2-environment-aware-speech-and-sound-deepfake-detection-challenge-evaluation.md) | Xueping Zhang et al. | ICME 2026 Grand Challenge (평가 계획서, arXiv) | 4 |
 | 2026 | [Investigating the Impact of Speech Enhancement on Audio Deepfake Detection in Noisy Environments](https://arxiv.org/abs/2603.14767) · [📝 요약](../summaries/investigating-the-impact-of-speech-enhancement-on-audio-deepfake-detection-in-no.md) | Anacin et al. | Conference on Algebraic Informatics | 3 |

@@ -1,6 +1,6 @@
 # Cross-Domain & Multimodal
 
-> 90 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-23
+> 90 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-24
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|

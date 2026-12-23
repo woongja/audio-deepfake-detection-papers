@@ -1,9 +1,10 @@
 # Detection Architectures & Encoders
 
-> 262 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-23
+> 263 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-24
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
+| 2027 | [Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670) · [📝 요약](../summaries/right-tool-for-the-right-task-detecting-emotive-deepfakes-using-emotive-features.md) | Magdalena Gołębiowska et al. | IUI '27 |  |
 | 2026 | [XLSR-MamBo: Scaling the Hybrid Mamba-Attention Backbone for Audio Deepfake Detection](https://arxiv.org/abs/2601.02944) · [📝 요약](../summaries/xlsr-mambo-scaling-the-hybrid-mamba-attention-backbone-for-audio-deepfake-detect.md) | Kwok-Ho Ng et al. | arXiv | 1 |
 | 2026 | [Dual-level principal component fusion networks for synthetic speech detection](https://www.semanticscholar.org/paper/4ac30b81bcac8dde3a06e60f71dcbfeee0951605) | Kaijun Mai et al. | Information Fusion | 1 |
 | 2026 | [Multi-task Transformer for Explainable Speech Deepfake Detection via Formant Modeling](https://arxiv.org/abs/2601.14850) · [📝 요약](../summaries/multi-task-transformer-for-explainable-speech-deepfake-detection-via-formant-mod.md) | Viola Negroni et al. | IEEE International Conference on Acoustics, Speech, and Signal Processing | 0 |

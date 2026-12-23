@@ -1,9 +1,10 @@
 # SSL Front-Ends (wav2vec2 / WavLM / HuBERT)
 
-> 259 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-23
+> 260 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-24
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
+| 2027 | [Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features](https://arxiv.org/abs/2612.36670) · [📝 요약](../summaries/right-tool-for-the-right-task-detecting-emotive-deepfakes-using-emotive-features.md) | Magdalena Gołębiowska et al. | IUI '27 |  |
 | 2026 | [WST-X Series: Wavelet Scattering Transform for Interpretable Speech Deepfake Detection](https://arxiv.org/abs/2602.02980) · [📝 요약](../summaries/wst-x-series-wavelet-scattering-transform-for-interpretable-speech-deepfake-dete.md) | Xi Xuan et al. | arXiv | 3 |
 | 2026 | [Evolutionary Multi-Objective Fusion of Deepfake Speech Detectors](https://arxiv.org/abs/2604.01330) · [📝 요약](../summaries/evolutionary-multi-objective-fusion-of-deepfake-speech-detectors.md) | Vojtvech Stanvek et al. | arXiv | 3 |
 | 2026 | [Layer-Wise Decision Fusion for Fake Audio Detection Using XLS-R](https://www.semanticscholar.org/paper/8161f3f22ef0466a00871c24f2c4dc2277d0013f) | Yixuan Xiao et al. | Interspeech | 3 |
