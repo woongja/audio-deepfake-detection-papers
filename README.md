@@ -1,6 +1,6 @@
 # Audio Deepfake Detection Papers
 
-![papers](https://img.shields.io/badge/papers-1442-blue) ![updated](https://img.shields.io/badge/updated-2026--12--24-green)
+![papers](https://img.shields.io/badge/papers-1442-blue) ![updated](https://img.shields.io/badge/updated-2026--12--25-green)
 
 A curated list of audio deepfake detection (anti-spoofing) papers,
 organized by topic and year, with venues, citation counts, and arXiv links.
