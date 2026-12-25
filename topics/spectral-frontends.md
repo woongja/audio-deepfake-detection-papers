@@ -1,6 +1,6 @@
 # Spectral & Signal-Processing Front-Ends
 
-> 617 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-25
+> 617 papers · part of [audio-deepfake-detection-papers](https://github.com/woongja/audio-deepfake-detection-papers) · updated 2026-12-26
 
 | Year | Title | First Author | Venue | Citations |
 |---|---|---|---|---|
